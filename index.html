@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ward-Wise Pollution Action Dashboard – Delhi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <!-- Top Navigation Bar -->
+        <nav class="top-nav">
+            <div class="nav-content">
+                <div class="nav-brand">
+                    <a href="index.html" class="brand-link">
+                        <span class="brand-icon">🏛️</span>
+                        <span class="brand-text">Delhi Smart City</span>
+                    </a>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="index.html" class="nav-link active">Dashboard</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="compare.html" class="nav-link">Compare</a>
+                    <a href="health-tips.html" class="nav-link">Health Tips</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+                <div class="nav-info">
+                    <span class="last-update">Last Updated: <span id="update-time">--</span></span>
+                </div>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <div class="container">
+            <!-- Header -->
+            <header>
+                <div class="header-content">
+                    <div class="header-main">
+                        <h1>Ward-Wise Pollution Action Dashboard</h1>
+                        <p class="subtitle">Real-time Air Quality Monitoring & Action Recommendations</p>
+                    </div>
+                    <div class="header-badge">
+                        <span class="badge-label">Status</span>
+                        <span class="badge-value" id="header-status">Active</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Quick Stats Overview -->
+            <section class="quick-stats">
+                <div class="quick-stats-grid">
+                    <div class="quick-stat-card">
+                        <div class="quick-stat-icon">🏛️</div>
+                        <div class="quick-stat-content">
+                            <div class="quick-stat-value">5</div>
+                            <div class="quick-stat-label">Wards Monitored</div>
+                        </div>
+                    </div>
+                    <div class="quick-stat-card">
+                        <div class="quick-stat-icon">📊</div>
+                        <div class="quick-stat-content">
+                            <div class="quick-stat-value">24/7</div>
+                            <div class="quick-stat-label">Real-time Monitoring</div>
+                        </div>
+                    </div>
+                    <div class="quick-stat-card">
+                        <div class="quick-stat-icon">🌡️</div>
+                        <div class="quick-stat-content">
+                            <div class="quick-stat-value">3</div>
+                            <div class="quick-stat-label">Pollutants Tracked</div>
+                        </div>
+                    </div>
+                    <div class="quick-stat-card">
+                        <div class="quick-stat-icon">✅</div>
+                        <div class="quick-stat-content">
+                            <div class="quick-stat-value">Active</div>
+                            <div class="quick-stat-label">System Status</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Ward Selection -->
+            <section class="control-panel">
+                <div class="ward-selection">
+                    <label for="ward-select" class="control-label">
+                        <span class="label-icon">📍</span>
+                        Select Ward
+                    </label>
+                    <select id="ward-select" class="ward-select">
+                        <option value="">-- Select a Ward --</option>
+                    </select>
+                </div>
+                <div class="update-controls">
+                    <button id="update-btn" class="update-btn" title="Simulate real-time data update">
+                        <span class="btn-icon">🔄</span>
+                        <span class="btn-text">Update Data</span>
+                    </button>
+                    <span class="update-status" id="update-status"></span>
+                </div>
+            </section>
+
+            <!-- Main Dashboard Grid -->
+            <div class="dashboard-grid">
+                <!-- AQI Status Card -->
+                <section class="aqi-status-card" id="aqi-card">
+                    <div class="card-header">
+                        <h2 class="card-title">
+                            <span class="title-icon">🌡️</span>
+                            Air Quality Index
+                        </h2>
+                        <span class="card-badge">Primary Metric</span>
+                    </div>
+                    <div class="aqi-content">
+                        <div class="aqi-value-container">
+                            <div class="aqi-value" id="aqi-value">--</div>
+                            <div class="aqi-label">AQI</div>
+                        </div>
+                        <div class="aqi-status-container">
+                            <div class="aqi-status" id="aqi-status">Select a ward to view data</div>
+                            <div class="aqi-indicator" id="aqi-indicator"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Pollution Metrics Grid -->
+                <section class="metrics-section">
+                    <div class="section-header">
+                        <h2 class="section-title">Pollutant Concentrations</h2>
+                        <span class="section-subtitle">Real-time measurements</span>
+                    </div>
+                    <div class="metrics-grid" id="metrics-grid">
+                        <div class="metric-card">
+                            <div class="metric-icon">💨</div>
+                            <div class="metric-content">
+                                <div class="metric-label">PM2.5</div>
+                                <div class="metric-value" id="pm25-value">--</div>
+                                <div class="metric-unit">μg/m³</div>
+                            </div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon">🌫️</div>
+                            <div class="metric-content">
+                                <div class="metric-label">PM10</div>
+                                <div class="metric-value" id="pm10-value">--</div>
+                                <div class="metric-unit">μg/m³</div>
+                            </div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon">🚗</div>
+                            <div class="metric-content">
+                                <div class="metric-label">NO₂</div>
+                                <div class="metric-value" id="no2-value">--</div>
+                                <div class="metric-unit">μg/m³</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Chart Section -->
+            <section class="chart-section">
+                <div class="section-header">
+                    <h2 class="section-title">Pollutant Levels Analysis</h2>
+                    <span class="section-subtitle">Comparative visualization</span>
+                </div>
+                <div class="chart-container">
+                    <canvas id="pollution-chart"></canvas>
+                </div>
+            </section>
+
+            <!-- Bottom Grid: Sources and Actions -->
+            <div class="bottom-grid">
+                <!-- Key Pollution Sources -->
+                <section class="sources-section">
+                    <div class="section-header">
+                        <h2 class="section-title">Key Pollution Sources</h2>
+                        <span class="section-subtitle">Identified contributors</span>
+                    </div>
+                    <div class="sources-list" id="sources-list">
+                        <p class="empty-state">Select a ward to view pollution sources</p>
+                    </div>
+                </section>
+
+                <!-- Recommended Actions -->
+                <section class="actions-section">
+                    <div class="section-header">
+                        <h2 class="section-title">Recommended Actions</h2>
+                        <span class="section-subtitle">Priority interventions</span>
+                    </div>
+                    <div class="actions-list" id="actions-list">
+                        <p class="empty-state">Select a ward to view recommended actions</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compare Wards - Delhi Smart City</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <!-- Top Navigation Bar -->
+        <nav class="top-nav">
+            <div class="nav-content">
+                <div class="nav-brand">
+                    <a href="index.html" class="brand-link">
+                        <span class="brand-icon">🏛️</span>
+                        <span class="brand-text">Delhi Smart City</span>
+                    </a>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="index.html" class="nav-link">Dashboard</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="compare.html" class="nav-link active">Compare</a>
+                    <a href="health-tips.html" class="nav-link">Health Tips</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+                <div class="nav-info">
+                    <span class="last-update">Ward Comparison</span>
+                </div>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <div class="container">
+            <header class="page-header">
+                <h1>Compare Wards</h1>
+                <p class="subtitle">Side-by-side comparison of air quality across different wards</p>
+            </header>
+
+            <!-- Ward Selection -->
+            <section class="control-panel">
+                <div class="compare-selection">
+                    <div class="ward-select-group">
+                        <label for="ward1-select" class="control-label">
+                            <span class="label-icon">📍</span>
+                            Ward 1
+                        </label>
+                        <select id="ward1-select" class="ward-select">
+                            <option value="">-- Select Ward --</option>
+                        </select>
+                    </div>
+                    <div class="ward-select-group">
+                        <label for="ward2-select" class="control-label">
+                            <span class="label-icon">📍</span>
+                            Ward 2
+                        </label>
+                        <select id="ward2-select" class="ward-select">
+                            <option value="">-- Select Ward --</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Comparison Results -->
+            <div id="comparison-results" class="comparison-results" style="display: none;">
+                <!-- AQI Comparison -->
+                <section class="info-section">
+                    <h2 class="section-title">AQI Comparison</h2>
+                    <div class="comparison-cards">
+                        <div class="comparison-card" id="ward1-aqi-card">
+                            <div class="comparison-header">
+                                <h3 id="ward1-name">Ward 1</h3>
+                                <span class="comparison-badge" id="ward1-badge">--</span>
+                            </div>
+                            <div class="comparison-value" id="ward1-aqi">--</div>
+                            <div class="comparison-status" id="ward1-status">--</div>
+                        </div>
+                        <div class="comparison-card" id="ward2-aqi-card">
+                            <div class="comparison-header">
+                                <h3 id="ward2-name">Ward 2</h3>
+                                <span class="comparison-badge" id="ward2-badge">--</span>
+                            </div>
+                            <div class="comparison-value" id="ward2-aqi">--</div>
+                            <div class="comparison-status" id="ward2-status">--</div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Pollutants Comparison Chart -->
+                <section class="chart-section">
+                    <div class="section-header">
+                        <h2 class="section-title">Pollutants Comparison</h2>
+                        <span class="section-subtitle">Side-by-side analysis</span>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="comparison-chart"></canvas>
+                    </div>
+                </section>
+
+                <!-- Detailed Metrics -->
+                <section class="info-section">
+                    <h2 class="section-title">Detailed Metrics</h2>
+                    <div class="metrics-comparison">
+                        <div class="metric-comparison-row">
+                            <div class="metric-label-compare">PM2.5</div>
+                            <div class="metric-values-compare">
+                                <span id="ward1-pm25">--</span>
+                                <span class="vs">vs</span>
+                                <span id="ward2-pm25">--</span>
+                            </div>
+                        </div>
+                        <div class="metric-comparison-row">
+                            <div class="metric-label-compare">PM10</div>
+                            <div class="metric-values-compare">
+                                <span id="ward1-pm10">--</span>
+                                <span class="vs">vs</span>
+                                <span id="ward2-pm10">--</span>
+                            </div>
+                        </div>
+                        <div class="metric-comparison-row">
+                            <div class="metric-label-compare">NO₂</div>
+                            <div class="metric-values-compare">
+                                <span id="ward1-no2">--</span>
+                                <span class="vs">vs</span>
+                                <span id="ward2-no2">--</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Empty State -->
+            <div id="empty-state" class="empty-state-section">
+                <div class="empty-state-card">
+                    <span class="empty-icon">📊</span>
+                    <h2>Select Two Wards to Compare</h2>
+                    <p>Choose two different wards from the dropdowns above to see a side-by-side comparison of their air quality metrics.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="compare.js"></script>
+</body>
+</html>
+
+

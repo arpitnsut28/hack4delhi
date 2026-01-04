@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Air Quality - Delhi Smart City</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <!-- Top Navigation Bar -->
+        <nav class="top-nav">
+            <div class="nav-content">
+                <div class="nav-brand">
+                    <a href="index.html" class="brand-link">
+                        <span class="brand-icon">🏛️</span>
+                        <span class="brand-text">Delhi Smart City</span>
+                    </a>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="index.html" class="nav-link">Dashboard</a>
+                    <a href="about.html" class="nav-link active">About</a>
+                    <a href="compare.html" class="nav-link">Compare</a>
+                    <a href="health-tips.html" class="nav-link">Health Tips</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+                <div class="nav-info">
+                    <span class="last-update">Air Quality Information</span>
+                </div>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <div class="container">
+            <header class="page-header">
+                <h1>About Air Quality Index (AQI)</h1>
+                <p class="subtitle">Understanding air quality and its impact on health</p>
+            </header>
+
+            <!-- What is AQI Section -->
+            <section class="info-section">
+                <div class="info-card">
+                    <div class="info-icon">🌡️</div>
+                    <h2>What is AQI?</h2>
+                    <p>The Air Quality Index (AQI) is a numerical scale used to communicate how polluted the air currently is or how polluted it is forecast to become. The AQI focuses on health effects you may experience within a few hours or days after breathing polluted air.</p>
+                    <p>AQI values range from 0 to 500, with higher values indicating greater levels of air pollution and greater health concerns.</p>
+                </div>
+            </section>
+
+            <!-- AQI Categories -->
+            <section class="info-section">
+                <h2 class="section-title">AQI Categories</h2>
+                <div class="aqi-categories">
+                    <div class="category-card good">
+                        <div class="category-header">
+                            <span class="category-range">0 - 50</span>
+                            <span class="category-label">Good</span>
+                        </div>
+                        <p>Air quality is satisfactory, and air pollution poses little or no risk.</p>
+                    </div>
+                    <div class="category-card moderate">
+                        <div class="category-header">
+                            <span class="category-range">51 - 100</span>
+                            <span class="category-label">Moderate</span>
+                        </div>
+                        <p>Air quality is acceptable. However, sensitive individuals may experience minor breathing discomfort.</p>
+                    </div>
+                    <div class="category-card poor">
+                        <div class="category-header">
+                            <span class="category-range">101 - 200</span>
+                            <span class="category-label">Poor</span>
+                        </div>
+                        <p>Members of sensitive groups may experience health effects. The general public is less likely to be affected.</p>
+                    </div>
+                    <div class="category-card very-poor">
+                        <div class="category-header">
+                            <span class="category-range">201 - 300</span>
+                            <span class="category-label">Very Poor</span>
+                        </div>
+                        <p>Health alert: Everyone may begin to experience health effects. Sensitive groups may experience more serious effects.</p>
+                    </div>
+                    <div class="category-card severe">
+                        <div class="category-header">
+                            <span class="category-range">301+</span>
+                            <span class="category-label">Severe</span>
+                        </div>
+                        <p>Health warning of emergency conditions. The entire population is likely to be affected.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pollutants Section -->
+            <section class="info-section">
+                <h2 class="section-title">Common Air Pollutants</h2>
+                <div class="pollutants-grid">
+                    <div class="pollutant-card">
+                        <div class="pollutant-icon">💨</div>
+                        <h3>PM2.5</h3>
+                        <p><strong>Particulate Matter 2.5</strong> - Fine particles with diameter less than 2.5 micrometers. These can penetrate deep into the lungs and bloodstream, causing respiratory and cardiovascular problems.</p>
+                    </div>
+                    <div class="pollutant-card">
+                        <div class="pollutant-icon">🌫️</div>
+                        <h3>PM10</h3>
+                        <p><strong>Particulate Matter 10</strong> - Coarse particles with diameter less than 10 micrometers. These can irritate the eyes, nose, and throat, and worsen respiratory conditions.</p>
+                    </div>
+                    <div class="pollutant-card">
+                        <div class="pollutant-icon">🚗</div>
+                        <h3>NO₂</h3>
+                        <p><strong>Nitrogen Dioxide</strong> - A toxic gas primarily from vehicle emissions and industrial processes. It can cause respiratory inflammation and increase susceptibility to respiratory infections.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Health Impacts -->
+            <section class="info-section">
+                <h2 class="section-title">Health Impacts</h2>
+                <div class="health-impacts">
+                    <div class="impact-item">
+                        <span class="impact-icon">👶</span>
+                        <div>
+                            <h3>Children</h3>
+                            <p>More vulnerable due to developing lungs. Can lead to asthma, reduced lung function, and respiratory infections.</p>
+                        </div>
+                    </div>
+                    <div class="impact-item">
+                        <span class="impact-icon">👴</span>
+                        <div>
+                            <h3>Elderly</h3>
+                            <p>Higher risk of heart attacks, strokes, and respiratory diseases. Existing conditions may worsen.</p>
+                        </div>
+                    </div>
+                    <div class="impact-item">
+                        <span class="impact-icon">🫁</span>
+                        <div>
+                            <h3>Respiratory Patients</h3>
+                            <p>Asthma, COPD, and other respiratory conditions can be aggravated. Increased medication needs and hospital visits.</p>
+                        </div>
+                    </div>
+                    <div class="impact-item">
+                        <span class="impact-icon">❤️</span>
+                        <div>
+                            <h3>Cardiovascular</h3>
+                            <p>Can trigger heart attacks, strokes, and irregular heart rhythms, especially in people with existing heart conditions.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sources Section -->
+            <section class="info-section">
+                <h2 class="section-title">Common Pollution Sources</h2>
+                <div class="sources-grid">
+                    <div class="source-card">
+                        <span class="source-icon">🚗</span>
+                        <h3>Traffic Emissions</h3>
+                        <p>Vehicles are a major source of NO₂, PM2.5, and PM10 in urban areas.</p>
+                    </div>
+                    <div class="source-card">
+                        <span class="source-icon">🏗️</span>
+                        <h3>Construction</h3>
+                        <p>Dust from construction sites contributes significantly to PM10 levels.</p>
+                    </div>
+                    <div class="source-card">
+                        <span class="source-icon">🏭</span>
+                        <h3>Industrial</h3>
+                        <p>Factories and power plants emit various pollutants including PM and NO₂.</p>
+                    </div>
+                    <div class="source-card">
+                        <span class="source-icon">🔥</span>
+                        <h3>Stubble Burning</h3>
+                        <p>Agricultural burning releases large amounts of PM2.5 and PM10.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize mobile menu
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileToggle = document.getElementById('mobile-menu-toggle');
+            const navMenu = document.getElementById('nav-menu');
+            
+            if (mobileToggle && navMenu) {
+                mobileToggle.addEventListener('click', function() {
+                    navMenu.classList.toggle('active');
+                    this.classList.toggle('active');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+
+

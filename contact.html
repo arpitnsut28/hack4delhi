@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Help - Delhi Smart City</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <!-- Top Navigation Bar -->
+        <nav class="top-nav">
+            <div class="nav-content">
+                <div class="nav-brand">
+                    <a href="index.html" class="brand-link">
+                        <span class="brand-icon">🏛️</span>
+                        <span class="brand-text">Delhi Smart City</span>
+                    </a>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="index.html" class="nav-link">Dashboard</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="compare.html" class="nav-link">Compare</a>
+                    <a href="health-tips.html" class="nav-link">Health Tips</a>
+                    <a href="contact.html" class="nav-link active">Contact</a>
+                </div>
+                <div class="nav-info">
+                    <span class="last-update">Get Help</span>
+                </div>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <div class="container">
+            <header class="page-header">
+                <h1>Contact & Help</h1>
+                <p class="subtitle">Get in touch or find answers to common questions</p>
+            </header>
+
+            <!-- FAQ Section -->
+            <section class="info-section">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span class="faq-icon">❓</span>
+                            <h3>How often is the air quality data updated?</h3>
+                        </div>
+                        <div class="faq-answer">
+                            <p>The dashboard displays real-time air quality data. You can use the "Update Data" button to refresh the latest readings for any selected ward.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span class="faq-icon">❓</span>
+                            <h3>What should I do if the AQI is very high in my area?</h3>
+                        </div>
+                        <div class="faq-answer">
+                            <p>If AQI is above 200 (Very Poor) or 300 (Severe), minimize outdoor activities, wear N95 masks, keep windows closed, and use air purifiers. Check the Health Tips page for detailed guidelines.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span class="faq-icon">❓</span>
+                            <h3>How accurate is the air quality data?</h3>
+                        </div>
+                        <div class="faq-answer">
+                            <p>This dashboard uses simulated data for demonstration purposes. In a real implementation, data would come from certified air quality monitoring stations.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span class="faq-icon">❓</span>
+                            <h3>Can I compare air quality between different wards?</h3>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! Visit the Compare page to select two wards and see a side-by-side comparison of their air quality metrics, including AQI, PM2.5, PM10, and NO₂ levels.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span class="faq-icon">❓</span>
+                            <h3>What do the different pollutant levels mean?</h3>
+                        </div>
+                        <div class="faq-answer">
+                            <p>PM2.5 and PM10 are particulate matter of different sizes. NO₂ is nitrogen dioxide from vehicle emissions. Higher levels indicate worse air quality. Visit the About page for detailed explanations.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span class="faq-icon">❓</span>
+                            <h3>Who should be most concerned about air pollution?</h3>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Children, elderly, pregnant women, and people with respiratory or cardiovascular conditions are most vulnerable. They should take extra precautions during poor air quality days.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Information -->
+            <section class="info-section">
+                <h2 class="section-title">Contact Information</h2>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <span class="contact-icon">📧</span>
+                        <h3>Email</h3>
+                        <p>airquality@delhismartcity.gov.in</p>
+                        <p class="contact-note">For general inquiries and support</p>
+                    </div>
+                    <div class="contact-card">
+                        <span class="contact-icon">📞</span>
+                        <h3>Phone</h3>
+                        <p>1800-XXX-XXXX</p>
+                        <p class="contact-note">24/7 helpline for emergencies</p>
+                    </div>
+                    <div class="contact-card">
+                        <span class="contact-icon">📍</span>
+                        <h3>Address</h3>
+                        <p>Delhi Smart City Office<br>New Delhi, India</p>
+                        <p class="contact-note">Visit during office hours</p>
+                    </div>
+                    <div class="contact-card">
+                        <span class="contact-icon">🌐</span>
+                        <h3>Website</h3>
+                        <p>www.delhismartcity.gov.in</p>
+                        <p class="contact-note">For more information</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Emergency Information -->
+            <section class="info-section">
+                <div class="emergency-card">
+                    <div class="emergency-header">
+                        <span class="emergency-icon">🚨</span>
+                        <h2>Emergency Contacts</h2>
+                    </div>
+                    <div class="emergency-content">
+                        <div class="emergency-item">
+                            <strong>Medical Emergency:</strong> 102 (Ambulance)
+                        </div>
+                        <div class="emergency-item">
+                            <strong>Fire Department:</strong> 101
+                        </div>
+                        <div class="emergency-item">
+                            <strong>Police:</strong> 100
+                        </div>
+                        <div class="emergency-item">
+                            <strong>Air Quality Helpline:</strong> 1800-XXX-XXXX
+                        </div>
+                        <p class="emergency-note">If you experience severe breathing difficulties during high pollution, seek immediate medical attention.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Additional Resources -->
+            <section class="info-section">
+                <h2 class="section-title">Additional Resources</h2>
+                <div class="resources-grid">
+                    <div class="resource-card">
+                        <span class="resource-icon">📚</span>
+                        <h3>Educational Materials</h3>
+                        <p>Download guides and brochures about air quality and health protection.</p>
+                    </div>
+                    <div class="resource-card">
+                        <span class="resource-icon">📱</span>
+                        <h3>Mobile App</h3>
+                        <p>Download our mobile app for real-time air quality updates on the go.</p>
+                    </div>
+                    <div class="resource-card">
+                        <span class="resource-icon">📊</span>
+                        <h3>Data Reports</h3>
+                        <p>Access historical data and detailed air quality reports for research purposes.</p>
+                    </div>
+                    <div class="resource-card">
+                        <span class="resource-icon">🤝</span>
+                        <h3>Community Programs</h3>
+                        <p>Join community initiatives to improve air quality in your neighborhood.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileToggle = document.getElementById('mobile-menu-toggle');
+            const navMenu = document.getElementById('nav-menu');
+            
+            if (mobileToggle && navMenu) {
+                mobileToggle.addEventListener('click', function() {
+                    navMenu.classList.toggle('active');
+                    this.classList.toggle('active');
+                });
+            }
+
+            // FAQ toggle functionality
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', function() {
+                    const faqItem = this.parentElement;
+                    const isActive = faqItem.classList.contains('active');
+                    
+                    // Close all other FAQs
+                    document.querySelectorAll('.faq-item').forEach(item => {
+                        item.classList.remove('active');
+                    });
+                    
+                    // Toggle current FAQ
+                    if (!isActive) {
+                        faqItem.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
+

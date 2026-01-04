@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Tips - Delhi Smart City</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <!-- Top Navigation Bar -->
+        <nav class="top-nav">
+            <div class="nav-content">
+                <div class="nav-brand">
+                    <a href="index.html" class="brand-link">
+                        <span class="brand-icon">🏛️</span>
+                        <span class="brand-text">Delhi Smart City</span>
+                    </a>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="index.html" class="nav-link">Dashboard</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="compare.html" class="nav-link">Compare</a>
+                    <a href="health-tips.html" class="nav-link active">Health Tips</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+                <div class="nav-info">
+                    <span class="last-update">Health & Safety</span>
+                </div>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <div class="container">
+            <header class="page-header">
+                <h1>Health Tips & Safety Guidelines</h1>
+                <p class="subtitle">Protect yourself and your family from air pollution</p>
+            </header>
+
+            <!-- AQI-based Tips -->
+            <section class="info-section">
+                <h2 class="section-title">Tips by Air Quality Level</h2>
+                
+                <div class="tips-container">
+                    <!-- Good AQI -->
+                    <div class="tip-card good">
+                        <div class="tip-header">
+                            <span class="tip-icon">✅</span>
+                            <h3>Good (0-50 AQI)</h3>
+                        </div>
+                        <div class="tip-content">
+                            <ul>
+                                <li>Enjoy outdoor activities normally</li>
+                                <li>No special precautions needed</li>
+                                <li>Maintain regular exercise routines</li>
+                                <li>Keep windows open for ventilation</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Moderate AQI -->
+                    <div class="tip-card moderate">
+                        <div class="tip-header">
+                            <span class="tip-icon">⚠️</span>
+                            <h3>Moderate (51-100 AQI)</h3>
+                        </div>
+                        <div class="tip-content">
+                            <ul>
+                                <li>Sensitive individuals should reduce prolonged outdoor activities</li>
+                                <li>Children and elderly should take breaks during outdoor play</li>
+                                <li>People with respiratory conditions should monitor symptoms</li>
+                                <li>Consider wearing a mask during outdoor exercise</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Poor AQI -->
+                    <div class="tip-card poor">
+                        <div class="tip-header">
+                            <span class="tip-icon">🔶</span>
+                            <h3>Poor (101-200 AQI)</h3>
+                        </div>
+                        <div class="tip-content">
+                            <ul>
+                                <li>Avoid prolonged outdoor activities</li>
+                                <li>Wear N95 or N99 masks when going outside</li>
+                                <li>Keep windows and doors closed</li>
+                                <li>Use air purifiers indoors</li>
+                                <li>Children and elderly should stay indoors</li>
+                                <li>Postpone outdoor exercise</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Very Poor AQI -->
+                    <div class="tip-card very-poor">
+                        <div class="tip-header">
+                            <span class="tip-icon">🔴</span>
+                            <h3>Very Poor (201-300 AQI)</h3>
+                        </div>
+                        <div class="tip-content">
+                            <ul>
+                                <li>Minimize all outdoor activities</li>
+                                <li>Wear N95/N99 masks if you must go outside</li>
+                                <li>Keep all windows and doors tightly closed</li>
+                                <li>Use air purifiers with HEPA filters</li>
+                                <li>Children should not play outdoors</li>
+                                <li>Elderly and sick should stay indoors</li>
+                                <li>Consider postponing non-essential travel</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Severe AQI -->
+                    <div class="tip-card severe">
+                        <div class="tip-header">
+                            <span class="tip-icon">🚨</span>
+                            <h3>Severe (301+ AQI)</h3>
+                        </div>
+                        <div class="tip-content">
+                            <ul>
+                                <li><strong>Avoid all outdoor activities</strong></li>
+                                <li>Stay indoors as much as possible</li>
+                                <li>Wear N95/N99 masks if you must go outside</li>
+                                <li>Keep all windows and doors sealed</li>
+                                <li>Use high-quality air purifiers continuously</li>
+                                <li>Children should not attend school if possible</li>
+                                <li>Elderly and sick should avoid going out</li>
+                                <li>Seek medical help if experiencing breathing difficulties</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- General Tips -->
+            <section class="info-section">
+                <h2 class="section-title">General Protection Tips</h2>
+                <div class="general-tips-grid">
+                    <div class="general-tip-card">
+                        <span class="general-tip-icon">😷</span>
+                        <h3>Wear Masks</h3>
+                        <p>Use N95 or N99 masks when air quality is poor. Regular cloth masks are not effective against fine particles.</p>
+                    </div>
+                    <div class="general-tip-card">
+                        <span class="general-tip-icon">🏠</span>
+                        <h3>Indoor Air Quality</h3>
+                        <p>Use air purifiers, keep windows closed during high pollution, and avoid indoor smoking or burning.</p>
+                    </div>
+                    <div class="general-tip-card">
+                        <span class="general-tip-icon">🌿</span>
+                        <h3>Air-Purifying Plants</h3>
+                        <p>Plants like spider plants, peace lilies, and snake plants can help improve indoor air quality.</p>
+                    </div>
+                    <div class="general-tip-card">
+                        <span class="general-tip-icon">💧</span>
+                        <h3>Stay Hydrated</h3>
+                        <p>Drink plenty of water to help your body flush out toxins and keep your respiratory system healthy.</p>
+                    </div>
+                    <div class="general-tip-card">
+                        <span class="general-tip-icon">⏰</span>
+                        <h3>Timing Matters</h3>
+                        <p>Avoid outdoor activities during peak pollution hours (early morning and late evening in many areas).</p>
+                    </div>
+                    <div class="general-tip-card">
+                        <span class="general-tip-icon">🏥</span>
+                        <h3>Monitor Symptoms</h3>
+                        <p>Watch for symptoms like coughing, wheezing, or difficulty breathing. Consult a doctor if symptoms persist.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Vulnerable Groups -->
+            <section class="info-section">
+                <h2 class="section-title">Special Care for Vulnerable Groups</h2>
+                <div class="vulnerable-groups">
+                    <div class="vulnerable-card">
+                        <span class="vulnerable-icon">👶</span>
+                        <h3>Children</h3>
+                        <ul>
+                            <li>Children breathe more air per body weight than adults</li>
+                            <li>Their lungs are still developing</li>
+                            <li>Limit outdoor play during poor air quality</li>
+                            <li>Ensure indoor activities are available</li>
+                        </ul>
+                    </div>
+                    <div class="vulnerable-card">
+                        <span class="vulnerable-icon">👴</span>
+                        <h3>Elderly</h3>
+                        <ul>
+                            <li>Higher risk of heart and lung problems</li>
+                            <li>Existing conditions may worsen</li>
+                            <li>Stay indoors during high pollution</li>
+                            <li>Keep medications readily available</li>
+                        </ul>
+                    </div>
+                    <div class="vulnerable-card">
+                        <span class="vulnerable-icon">🫁</span>
+                        <h3>Respiratory Patients</h3>
+                        <ul>
+                            <li>Asthma, COPD, and other conditions are aggravated</li>
+                            <li>Keep rescue medications close</li>
+                            <li>Avoid outdoor exercise</li>
+                            <li>Consult doctor if symptoms worsen</li>
+                        </ul>
+                    </div>
+                    <div class="vulnerable-card">
+                        <span class="vulnerable-icon">🤰</span>
+                        <h3>Pregnant Women</h3>
+                        <ul>
+                            <li>Air pollution can affect fetal development</li>
+                            <li>Limit exposure to polluted air</li>
+                            <li>Stay indoors during high pollution</li>
+                            <li>Regular prenatal check-ups are important</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileToggle = document.getElementById('mobile-menu-toggle');
+            const navMenu = document.getElementById('nav-menu');
+            
+            if (mobileToggle && navMenu) {
+                mobileToggle.addEventListener('click', function() {
+                    navMenu.classList.toggle('active');
+                    this.classList.toggle('active');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+
+
